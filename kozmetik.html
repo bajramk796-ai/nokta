@@ -1,0 +1,1361 @@
+<!DOCTYPE html>
+<html lang="sq-XK" hreflang="sq-XK" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dyqani Online më i ri në kosovë dhe më i sigurtë për blerje dhe shitës">
+    <meta name="keyword" content="kozmetik teknologji veshje veglapune parfuma">
+    <title>Dyqani më i ri online në Kosovë | KRASmall</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="shortcut icon" href="img logo kras/kras-mall-logo3.png"  type="image/x-icon">
+
+    <style>
+        :root{
+    --primary-color: #ff6b00;
+    --header-gray: #7e858d;
+    --light-color: #f7fafc;
+    --koctasrnk: #EC6E00;
+    --siyah: #252525ee;
+}
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif; 
+    justify-content: space-around;
+    text-decoration: none;
+    list-style-type: none;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+}
+
+header{
+    height: 165px;
+    width: 100%;
+    padding: 4px 0;
+    position: relative;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.226);
+}
+
+.header-container{
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.logo{
+    height: 100px;
+    width: 30px;
+    padding: 1px;
+}
+
+.logo-img{
+    margin-top: 39px;
+    margin-left: -20px;
+    width: 180px;
+    height: 90px;
+}
+
+.ust-menu{
+    position:absolute;
+    height: 50px;
+    width: 100%;
+    background-color: #98989818;
+    font-size: 14px;
+}
+
+.ust-a{
+    gap: 6px;
+    padding: 0 16px;
+    border-right: 1px solid var(--siyah);
+    color: var(--siyah);
+    position: relative;
+    left: 530px;
+    top: 15px;
+}
+
+
+
+/* INPUT SEARCH */
+input{
+    position: absolute;
+    margin-top: -60px;
+    border: 1px solid #EC6E00;
+    color: rgb(49, 49, 49);
+    margin-left: 190px;
+    border-radius: 3px;
+    height: 45px;
+    width: 645px;
+    top: 130px;
+    font-size: 16px;
+    align-items: center;
+    outline: none;
+}
+
+.search-btn{
+    position: absolute;
+    margin-top: -54px;
+    margin-left: 800px;
+    border: none;
+    background: inherit;
+    color: #EC6E00;
+    height: 30px;
+    width: 10px;
+    border-radius: 19px;
+    padding-right: 30px;
+    font-size: 19px;
+    cursor: pointer;
+}
+
+.upmenu{
+    background-color: var(--light-color);
+    margin-left: 60%;
+    margin-top: -40px;
+}
+
+.upmenu a{
+    color: var(--siyah);
+    border-right: 1px solid var(--siyah);
+}
+
+
+/* GIRIS YAP VE SEPET */
+
+.renk-gir{
+    color: var(--siyah);
+}
+
+.giris{
+    position: absolute;
+    margin-top: -45px;
+    margin-left: 82%;
+    font-size: 18px;
+}
+
+.sepet-a{
+    color: var(--siyah);
+}
+
+.sepet{
+    position: absolute;
+    margin-top: -45px;
+    margin-left: 89%;
+    font-size: 18px;
+}
+
+.sepet-0{
+    color: #ffff;
+    background: #EC6E00;
+    width: 15px;
+    border-radius: 10px;
+    margin-left: 1138px;
+    margin-top: -53px;
+    display: flex;
+    position: absolute;
+}
+
+
+
+
+
+/* SAGA ISHARET CUBUGI */
+
+.fa-angle-right{
+    margin-left: 10px;
+}
+
+/* DROPDOWN */
+ul a{
+    color: var(--siyah);
+}
+/* KATEGORI */
+.dp{
+    font-weight: 700;
+    text-decoration: none;
+    font-size: 16px;
+    position: relative;
+    top: 29px;
+    left: 40px;
+    display: block;
+    line-height: 30px;
+    
+}
+
+.kategorit-li{
+    position: relative;
+    left: -30px;
+    width: 90px;
+    font-size: 16px;
+}
+
+.news-content{
+    position: absolute;
+    z-index: 1;
+    display: none;
+    margin-top: 2px;
+    margin-left: 15px;
+    height: 350px;
+    width: 260px;
+    background-color: white;
+    box-shadow: 0 0 1px black;
+}
+
+.news-content a{
+    padding: 15px;
+    font-size: 17px;
+}
+
+.news-content a:hover{
+    color: #EC6E00;
+}
+
+.kategorit-li:hover .news-content{
+    display: block;
+}
+
+/* SAGA ISHARET */
+.fa-angle-right{
+    position: absolute;
+    left: 230px;
+    padding: 7px;
+    
+}
+
+/* ME TE SHITURA */
+.meteshitura{
+    color: #EC6E00; 
+    margin-left: 35px; 
+    margin-top: -24px;
+}
+
+/* PRODKTE TE REJA */
+.dp-1{
+    position: absolute;
+    margin-top: 5px;
+    margin-left: 250px;
+}
+
+.dp-a{
+    color: #EC6E00;
+}
+
+/* KRASMALL OUTLET */
+.dp-2{
+    position: absolute;
+    margin-top: 3px;
+    margin-left: 390px;
+}
+
+.dp2-a{
+    color: rgb(0, 79, 164);
+}
+
+/* ME TE KERKUARA */
+.dp-3{
+    position: absolute;
+    margin-top: 3px;
+    margin-left: 540px;
+}
+
+.dp3-a{
+
+}
+
+
+/* TEKNOLOGJI DROPDOWN */
+.tekno{
+    position: absolute;
+    z-index: 1;
+    display: none;
+    box-shadow: 0 0 1px black;
+    background: white;
+    margin-left: 255px;
+    margin-top: -35px;
+    height: 350px;
+    width: 450px;
+}
+
+.tk-li{
+    position: relative;
+    height: 30px;
+    padding: 5px;
+}
+
+.tk-li:hover .tekno{
+    display: block;
+    color: #EC6E00;
+    
+}
+
+/* KOZMETIK DROPDOWN */
+.koz{
+    position: absolute;
+    z-index: 1;
+    display: none;
+    box-shadow: 0 0 1px black;
+    background: white;
+    margin-left: 255px;
+    margin-top: -85px;
+    height: 350px;
+    width: 450px;
+}
+
+.kz-li{
+    position: relative;
+    top: 20px;
+    height: 30px;
+    padding: 5px;
+}
+
+.kz-li:hover .koz{
+    display: block;
+}
+
+/* VESHJE DROPDOWN */
+.vesh{
+    position: absolute;
+    z-index: 1;
+    display: none;
+    box-shadow: 0 0 1px black;
+    background-color: white;
+    margin-left: 255px;
+    margin-top: -135px;
+    height: 350px;
+    width: 450px;
+}
+
+.vesh-li{
+    position: relative;
+    top: 40px;
+    height: 30px;
+    padding: 5px;
+}
+
+.vesh-li:hover .vesh{
+    display: block;   
+}
+
+/* VEGLA SHTEPIE */
+.vegl{
+    position: absolute;
+    z-index: 1;
+    display: none;
+    box-shadow: 0 0 1px black;
+    background-color: white;
+    margin-left: 255px;
+    margin-top: -235px;
+    height: 350px;
+    width: 450px;
+}
+
+.vegl-li{
+    position: relative;
+    top: 80px;
+    height: 30px;
+    padding: 5px;
+}
+
+.vegl-li:hover .vegl{
+    display: block;
+}
+
+/* AKSESOR */
+.akse{
+    position: absolute;
+    z-index: 1;
+    display: none;
+    box-shadow: 0 0 1px black;
+    background-color: white;
+    margin-left: 255px;
+    margin-top: -185px;
+    height: 350px;
+    width: 450px;
+}
+
+.akse-li{
+    position: relative;
+    top: 60px;
+    height: 30px;
+    padding: 5px;
+}
+
+.akse-li:hover .akse{
+    display: block;
+}
+
+/* PROTEIN */
+.prot{
+    position: absolute;
+    z-index: 1;
+    display: none;
+    box-shadow: 0 0 1px black;
+    background-color: white;
+    margin-left: 255px;
+    margin-top: -285px;
+    height: 350px;
+    width: 450px;
+}
+
+.prot-li{
+    position: relative;
+    top: 100px;
+    height: 30px;
+    padding: 5px;
+}
+
+.prot-li:hover .prot{
+    display: block;
+}
+
+/* KUJDES PERSONAL */
+.kujd{
+    position: absolute;
+    z-index: 1;
+    display: none;
+    box-shadow: 0 0 1px black;
+    background-color: white;
+    margin-left: 255px;
+    margin-top: -335px;
+    height: 350px;
+    width: 450px;
+}
+
+.kujd-li{
+    position: relative;
+    top: 120px;
+    height: 30px;
+    padding: 5px;
+}
+
+.kujd-li:hover .kujd{
+    display: block;
+}
+
+
+.fa-bars{
+    display: none;
+}
+
+marquee{
+    display: none;
+}
+
+
+/* URUNLER */
+.urunler {
+    max-width: 1200px;
+    position: relative;
+    top: 100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.urunler h2 {
+    position: relative;
+    right: 327px;
+    grid-column: 1 / -1;
+    text-align: center;
+    font-weight: 700;
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+/* Ürün kartı */
+.urunler-a {
+    background-color: #fff;
+    border-radius: 2px;
+    border: 1px solid rgba(128, 128, 128, 0.326);
+    box-shadow: 0 2px 8px rgb(0 0 0 / 0.1);
+    text-decoration: none;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    transition: box-shadow 0.3s ease;
+}
+
+.urunler-a:hover {
+    box-shadow: 0 6px 15px rgb(0 0 0 / 0.15);
+}
+
+/* İndirim etiketi */
+.urun-span {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background-color: rgb(4, 189, 44);
+    color: white;
+    font-weight: 700;
+    font-size: 0.85rem;
+    padding: 5px 10px;
+    border-radius: 4px;
+    z-index: 10;
+}
+
+/* Ürün resmi */
+.urun-img {
+    width: 100%;
+    padding-top: 100%; /* Kare oranı için */
+    position: relative;
+    overflow: hidden;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.326);
+}
+
+.urun-img img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 70%;
+    height: 70%;
+    object-fit: contain;
+    transform: translate(-50%, -50%);
+}
+
+/* Ürün bilgileri */
+.urun-title {
+    padding: 15px 15px 5px 15px;
+    flex-grow: 1;
+}
+
+.urun-title1 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #222;
+}
+
+/* Fiyatlar */
+.urun-minus {
+    text-decoration: line-through;
+    color: #999;
+    font-size: 0.9rem;
+    position: relative;
+    left: 25px;
+    top: -12px;
+    margin-right: 10px;
+}
+
+.urun-price {
+    color: #EC6E00;
+    font-weight: 700;
+    font-size: 1.2rem;
+    position: relative;
+    left: 20px;
+    top: -10px;
+}
+
+/* Fiyat alanı */
+.fiyat-container {
+    display: flex;
+    align-items: center;
+    padding: 0 15px 15px 15px;
+}
+
+/* Buton */
+.btn-urun {
+    background-color: #EC6E00;
+    color: white;
+    border: none;
+    border-radius: 2px;
+    padding: 12px 0;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 200px;
+    height: 39px;
+    position: relative;
+    left: 11px;
+    top: -6px;
+}
+
+.btn-urun:hover {
+    background-color: #d65a00;
+}
+
+.baslik{
+    position: relative;
+    left: -415px;
+}
+
+.dyqani{
+    position: relative;
+    left: 10px;
+    top: -5px;
+    font-size: 15px;
+    color: #999;
+}
+
+/* FOOTER */
+ footer {
+            background-color: #f8f8f8;
+            color: rgba(0, 0, 0, 0.715);
+            padding: 30px 0;
+            margin-top: 700px;
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+        }
+
+        .footer-column h3 {
+            font-size: 18px;
+            margin-bottom: 15px;
+            position: relative;
+            padding-bottom: 8px;
+        }
+
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 30px;
+            height: 2px;
+            background-color: var(--primary-color);
+        }
+
+        .footer-column ul {
+            list-style: none;
+        }
+
+        .footer-column li {
+            margin-bottom: 10px;
+        }
+
+        .footer-column a {
+            color: var(--header-gray);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-column a:hover{
+            color: #222;
+        }
+ 
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .social-icons a {
+            font-size: 18px;
+        }
+
+        .social-icons a:hover{
+            color: #333;
+        }
+
+
+        .copyright {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(30, 29, 29, 0.114);
+        }
+
+        .img-footer{
+            position: relative;
+            left: 30px;
+            display: flex;
+            width: 300px;
+        }       
+/* FOOTER */
+
+/* Responsive ayarlar */
+@media (max-width: 600px) {
+    .urunler {
+        grid-template-columns: 1fr;
+        padding: 0 10px;
+        left: 100px;
+    }
+    .urunler h2 {
+        position: relative;
+        left: 0px;
+    }
+    .btn-urun{
+        display: none;
+    }
+    
+}
+
+
+
+
+
+
+/* LAPTOP COD SCREN */
+@media only screen and (max-width:1024px){
+    .kategorit-li{
+
+    }
+}
+
+
+/* TABLET COD SCREN */
+@media only screen and (min-width: 430px) and (max-width:768px){
+    .kategorit-li{display: none;}
+
+    .dp-3{display: none;}
+
+    .dp-1{display: none;}
+
+    .dp-2{display: none;}
+
+    header{width: 900px;
+        height: 170px;
+        max-width: 100%;
+        border-bottom: 1px solid gray;}
+
+    .ust-menu{background-color: #EC6E00;
+        width: 103%;}
+
+    .ust-a{display: none;}
+
+    .fa-bars{display: block;
+        font-size: 20px;
+        margin-top: -60px;
+        cursor: pointer;}
+
+        input{margin-top: -20px;
+        margin-left: 40px;
+        width: 550px;}
+
+    .search-btn{margin-top: 56px;
+        margin-left: 550px;
+        font-size: 20px;}
+
+    .logo-img{margin-top: 32px;
+            margin-left: 50px;}
+
+    .sepet{margin-top: 56px;
+        margin-left: 678px;
+        font-size: 20px;}
+
+        .sepet-0{margin-top: 47px;
+        margin-left: 692px; }
+
+    .giris{margin-top: 56px;
+        margin-left: 630px;
+        font-size: 20px;}                    
+}
+
+
+/* TELEFON COD MOBIL SCREN */
+@media(max-width:430px){
+    
+    .header-container{flex-direction: column;}
+
+    .kategorit-li {display: none;}
+
+    .dp-3{display: none;}
+
+    .dp-2{
+        display: none;
+    }
+
+    .all-product{
+        display: none;
+    }
+
+    .dp-1{display: none;}
+
+    header{width: 0;
+    max-width: 768px;
+    height: 170px;
+    box-shadow: 0 0 3px black;}
+
+    .ust-menu{background-color: #EC6E00;
+    width: 640px;
+    height: 40px;}
+
+    .ust-a{display: none;}
+
+    .fa-bars{display: block;
+    margin-top: -55px;         
+    margin-left: -35px;
+    font-size: 24px;
+    cursor: pointer;}
+
+    input{margin-top: -15px;
+    margin-left: 20px;
+    width: 520px;  }
+
+    .kategorit-li .fa-bars:hover{
+    display: block;}
+
+    .search-btn{margin-top: 48px;
+    font-size: 17px;
+    margin-left: 495px;}
+
+    .logo-img{margin-top: 22px;
+    margin-left: 45px;
+    height: 120px;
+    width: 220px;}
+
+    .giris{
+        font-size: 24px;
+        margin-top: 10px;margin-left: 470px;}
+
+    .sepet{
+        font-size: 24px;
+        margin-top: 10px;margin-left: 510px;}  
+    
+    .sepet-0{
+        font-size: 16px;
+        margin-top: 2px; margin-left: 527px;}
+
+    marquee{display: flex; background: #EC6E00; color: white;width: 640px; align-items: center;}
+
+    .categorii {display: flex;
+    flex-direction: column;}
+
+    .slider{
+        position: absolute;
+        left: 2px;
+        top: 199px;
+        width: 145%;
+        height: 350px;
+        border: 1px solid #ccc;
+        margin: 6px;
+        border-radius: 8px;}
+
+    .slider-item{
+        width: 50%;
+        height: 350px;
+    }  
+
+    .dyqani{
+        position: relative;
+        font-size: 18px;
+    }
+
+}
+
+
+
+
+
+    </style>
+    
+
+</head>
+<body>
+    <main>
+    <!-- UST MENU -->
+     <div class="ust-menu">
+            <a class="ust-a" href="#"><i class="fa-solid fa-pen-ruler"></i>Shërbimet tona</a>
+            <a class="ust-a" href="#">Dyqanet</a>
+            <a class="ust-a" href="#"><i class="fa-solid fa-truck-fast"></i>Porosia e shpejt</a>
+            <a class="ust-a" href="#"><i class="fa-solid fa-store"></i></i>Bëhuni Shitës në KRASmall</a>
+            <a class="ust-a" href="#" style="border: none;"><i class="fa-solid fa-inbox"></i>Na kontaktoni</a>
+     </div>
+
+    <!--  HEADER   -->
+    <header>
+      <div class="header-container">
+        <!-- LOGO IMG -->
+        <div class="logo">
+            <a href="index.html"><img class="logo-img" src="img logo kras/kras-mall-logo2.png" alt=""></a>
+        </div>
+        <!-- DROPDOWN ACILIR MENU-->
+        <ul class="dp">
+            <li class="kategorit-li">
+                <a class="kategori-a" style="margin-left: -15px; font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;" href="#">Kategoritë  <i style="position: absolute; margin-left: 10px; margin-top: 8px;" class="fa-solid fa-chevron-down"></i></a>
+                <div class="news-content">
+                    <ul>
+                        <li class="tk-li"><a href=""><i class="fa-solid fa-tv"></i>  ELEKTRONIK  <i class="fa-solid fa-angle-right"></i></a>
+                            <div class="tekno">
+                                <ul>
+                                    <a href=""><h4 class="meteshitura">Më të shitur</h4><i style="color: #EC6E00; margin-top: -22px; margin-left: 10px; position: absolute;" class="fa-solid fa-tags"></i></a>
+                                    <li><a href="#">Air pods</a></li>
+                                    <li><a href="#">Smart Whatch</a></li>
+                                    <li><a href="#">adasd</a><a href="#">dad</a><a href="#">asda</a></li>
+                                    <li><a href="#">af</a><a href="#">zc</a><a href="#">daa</a></li>
+                                    <li><a href="#">xc</a><a href="#">zczc</a><a href="#">adad</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="kz-li"><a href="linkler.html/kozmetik.html"><i class="fa-solid fa-wand-magic-sparkles"></i>  KOZMETIKË  <i class="fa-solid fa-angle-right"></i></a>
+                            <div class="koz">
+                                <ul>
+                                    <a href="#"><h4 class="meteshitura">Më të shitur</h4><i style="color: #EC6E00; margin-top: -22px; margin-left: 10px; position: absolute;" class="fa-solid fa-tags"></i></a>
+                                    <li><a href="#">Parfuma</a><a href="#">Parfuma të lira</a><a href="#">Parfum orgjinal</a><a href="#">Parfuma tester</a></li>
+                                    <li><a href="#">Gloss</a><a href="#">Parfuma me dhuratë</a><a href="#"></a><a href="#"></a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="vesh-li"><a href="linkler.html/veshje.html"><i class="fa-solid fa-shirt"></i>  VESHJE & MODË  <i class="fa-solid fa-angle-right"></i></a>
+                            <div class="vesh">
+                                <ul>
+                                    <a href=""><h4 class="meteshitura">Më të shitur</h4><i style="color: #EC6E00; margin-top: -22px; margin-left: 10px; position: absolute;" class="fa-solid fa-tags"></i></a>
+                                    <li><a href="#">Duksa</a></li>
+                                    <li><a href="#">Farmerka</a></li>
+                                    <li><a href="#">Maica</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="akse-li"><a href="linkler.html/aksesor.html">  AKSESORË  <i class="fa-solid fa-angle-right"></i></a>
+                            <div class="akse">
+                                <ul>
+                                    <a href=""><h4 class="meteshitura">Më të shitur</h4><i style="color: #EC6E00; margin-top: -22px; margin-left: 10px; position: absolute;" class="fa-solid fa-tags"></i></a>
+                                    <li><a href="#">afa</a></li>
+                                    <li><a href="#">gggg</a></li>
+                                    <li><a href="#">hhh</a></li>
+                                    <li><a href="#">aaaaa</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="vegl-li"><a href="linkler.html/vegla.html"><i class="fa-solid fa-house"></i>  VEGLA & STËPIE  <i class="fa-solid fa-angle-right"></i></a>
+                            <div class="vegl">
+                                <ul>
+                                    <a href="#"><h4 class="meteshitura">Më të shitur</h4><i style="color: #EC6E00; margin-top: -22px; margin-left: 10px; position: absolute;" class="fa-solid fa-tags"></i></a>
+                                    <li><a href="#">Seti Thikave</a><a href="#">alaksflaf</a></li>
+                                    <li><a href="#">dddd</a><a href="#">addad</a></li>
+                                    <li><a href="#">lll</a><a href="#">vbbb</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="prot-li"><a href="linkler.html/protein.html"><i class="fa-solid fa-dna"></i>  PROTEINA  <i class="fa-solid fa-angle-right"></i></a>
+                         <div class="prot">
+                            <ul>
+                                 <a href=""><h4 class="meteshitura">Më të shitur</h4><i style="color: #EC6E00; margin-top: -22px; margin-left: 10px; position: absolute;" class="fa-solid fa-tags"></i></a>
+                                <li><a href="#">asaa</a></li>
+                                <li><a href="#">ff</a></li>
+                                <li><a href="#">kk</a></li>
+                            </ul>
+                         </div>
+                        </li>
+                        <li class="kujd-li"><a href="linkler.html/kujdesi.html">  KUJDESI PERSONAL  <i class="fa-solid fa-angle-right"></i></a>
+                         <div class="kujd">
+                            <ul>
+                                <a href=""><h4 class="meteshitura">Më të shitur</h4><i style="color: #EC6E00; margin-top: -22px; margin-left: 10px; position: absolute;" class="fa-solid fa-tags"></i></a>
+                                <li><a href="#">aaa</a></li>
+                                <li><a href="#">bb</a></li>
+                                <li><a href="#">gg</a></li>
+                                <li><a href="#">vv</a></li>
+                            </ul>
+                         </div>
+                        </li>
+                    </ul>
+                </div>
+            </li>
+            <i class="fa-solid fa-bars"></i>
+        </ul>
+        
+        <!--  PRODUKTE REJA TE KERKUARA OUTLETA  -->
+        <ul class="dp-1">
+            <li>
+                <a class="dp-a" href="#">Produkte të reja</a>
+            </li>
+        </ul>
+        <ul class="dp-2">
+            <li>
+                <a class="dp2-a" href="#">KrasMall Outlet ★</a>
+            </li>
+        </ul>
+        <ul class="dp-3">
+            <li>
+                <a class="dp3-a" href="#">✨Më të shitura</a>
+            </li>
+        </ul>
+
+        <div class="giris">
+            <a class="sepet-a" href="#"><i class="fa-solid fa-user"></i></a>
+        </div>
+        <div class="sepet">
+            <a class="sepet-a" href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+        <h5 class="sepet-0">0</h5>
+        <!-- INPUT SEARCH -->
+        <span><input class="search" type="text" placeholder="  Kërkoni sipas kategorisë ose produktit..."></span>
+        <button class="search-btn">  <i class="fa-solid fa-magnifying-glass"></i></button>
+      </div>
+    </header>
+    <!--  HEADER END -->
+
+
+    <section class="urunler">
+        <h2 class="baslik">Produkte të Kozmetikës</h2>
+        <a class="urunler-a" href="#">
+            <div class="urun-container">
+                <div class="urun-img">
+                    <img class="urun-imag" src="img parfume/prada paradoxe.jpg" alt="">
+                    <p class="dyqani">Dyqani:Parfumm.era</p>
+                </div>
+                <div class="urun-title">
+                    <p class="urun-title1">Prada Paradoxe 90ml</p>
+                </div>
+                <h5 class="urun-minus">79,99 €</h5>
+                <h4 class="urun-price">43,99 €</h4>
+            </div>
+            <span class="urun-span">%15</span>
+            <button class="btn-urun">Shto në shport</button>
+        </a>
+        <a class="urunler-a" href="#">
+            <div class="urun-container">
+                <div class="urun-img">
+                    <img class="urun-imag" src="img parfume/versaceeros.webp" alt="">
+                    <p class="dyqani">Dyqani:Parfumm.era</p>
+                </div>
+                <div class="urun-title">
+                    <p class="urun-title1">Versace Eros 100ml</p>
+                </div>
+                <h5 class="urun-minus">79,99 €</h5>
+                <h4 class="urun-price">43,99 €</h4>
+            </div>
+            <span class="urun-span">%45</span>
+            <button class="btn-urun">Shto në shport</button>
+        </a>
+        <a class="urunler-a" href="#">
+            <div class="urun-container">
+                <div class="urun-img">
+                    <img class="urun-imag" src="img parfume/Lattafa-Yara-Perfume-For-Women-3-4-oz-Edp-100.webp" alt="">
+                    <p class="dyqani">Dyqani:Parfumm.era</p>
+                </div>
+                <div class="urun-title">
+                    <p class="urun-title1">Versace Eros 100ml</p>
+                </div>
+                <h5 class="urun-minus">79,99 €</h5>
+                <h4 class="urun-price">43,99 €</h4>
+            </div>
+            <span class="urun-span">%45</span>
+            <button class="btn-urun">Shto në shport</button>
+        </a>
+        <a class="urunler-a" href="#">
+            <div class="urun-container">
+                <div class="urun-img">
+                    <img class="urun-imag" src="img parfume/jpg.png" alt="">
+                    <p class="dyqani">Dyqani:Parfumm.era</p>
+                </div>
+                <div class="urun-title">
+                    <p class="urun-title1">Versace Eros 100ml</p>
+                </div>
+                <h5 class="urun-minus">79,99 €</h5>
+                <h4 class="urun-price">43,99 €</h4>
+            </div>
+            <span class="urun-span">%45</span>
+            <button class="btn-urun">Shto në shport</button>
+        </a>
+        <a class="urunler-a" href="#">
+            <div class="urun-container">
+                <div class="urun-img">
+                    <img class="urun-imag" src="img parfume/burbery my edp 50ml.webp" alt="">
+                    <p class="dyqani">Dyqani:Parfumm.era</p>
+                </div>
+                <div class="urun-title">
+                    <p class="urun-title1">Versace Eros 100ml</p>
+                </div>
+                <h5 class="urun-minus">79,99 €</h5>
+                <h4 class="urun-price">43,99 €</h4>
+            </div>
+            <span class="urun-span">%45</span>
+            <button class="btn-urun">Shto në shport</button>
+        </a>
+        <a class="urunler-a" href="#">
+            <div class="urun-container">
+                <div class="urun-img">
+                    <img class="urun-imag" src="img parfume/male_pf.png" alt="">
+                    <p class="dyqani">Dyqani:Parfumm.era</p>
+                </div>
+                <div class="urun-title">
+                    <p class="urun-title1">Prada Paradoxe 90ml</p>
+                </div>
+                <h5 class="urun-minus">79,99 €</h5>
+                <h4 class="urun-price">43,99 €</h4>
+            </div>
+            <span class="urun-span">%45</span>
+            <button class="btn-urun">Shto në shport</button>
+        </a>
+        <a class="urunler-a" href="#">
+            <div class="urun-container">
+                <div class="urun-img">
+                    <img class="urun-imag" src="img parfume/versace ble.jpg" alt="">
+                    <p class="dyqani">Dyqani:Parfumm.era</p>
+                </div>
+                <div class="urun-title">
+                    <p class="urun-title1">Versace Eros 100ml</p>
+                </div>
+                <h5 class="urun-minus">79,99 €</h5>
+                <h4 class="urun-price">43,99 €</h4>
+            </div>
+            <span class="urun-span">%45</span>
+            <button class="btn-urun">Shto në shport</button>
+        </a>
+        <a class="urunler-a" href="#">
+            <div class="urun-container">
+                <div class="urun-img">
+                    <img class="urun-imag" src="img parfume/scandal.jpg" alt="">
+                    <p class="dyqani">Dyqani:Parfumm.era</p>
+                </div>
+                <div class="urun-title">
+                    <p class="urun-title1">Versace Eros 100ml</p>
+                </div>
+                <h5 class="urun-minus">79,99 €</h5>
+                <h4 class="urun-price">43,99 €</h4>
+            </div>
+            <span class="urun-span">%45</span>
+            <button class="btn-urun">Shto në shport</button>
+        </a>
+        <a class="urunler-a" href="#">
+            <div class="urun-container">
+                <div class="urun-img">
+                    <img class="urun-imag" src="img parfume/prada erk.jpg" alt="">
+                    <p class="dyqani">Dyqani:Parfumm.era</p>
+                </div>
+                <div class="urun-title">
+                    <p class="urun-title1">Versace Eros 100ml</p>
+                </div>
+                <h5 class="urun-minus">79,99 €</h5>
+                <h4 class="urun-price">43,99 €</h4>
+            </div>
+            <span class="urun-span">%45</span>
+            <button class="btn-urun">Shto në shport</button>
+        </a>
+        <a class="urunler-a" href="#">
+            <div class="urun-container">
+                <div class="urun-img">
+                    <img class="urun-imag" src="img parfume/valentıno.jpg" alt="">
+                    <p class="dyqani">Dyqani:Parfumm.era</p>
+                </div>
+                <div class="urun-title">
+                    <p class="urun-title1">Versace Eros 100ml</p>
+                </div>
+                <h5 class="urun-minus">79,99 €</h5>
+                <h4 class="urun-price">43,99 €</h4>
+            </div>
+            <span class="urun-span">%45</span>
+            <button class="btn-urun">Shto në shport</button>
+        </a>
+        <a class="urunler-a" href="#">
+            <div class="urun-container">
+                <div class="urun-img">
+                    <img class="urun-imag" src="img parfume/prada paradoxe.jpg" alt="">
+                    <p class="dyqani">Dyqani:Parfumm.era</p>
+                </div>
+                <div class="urun-title">
+                    <p class="urun-title1">Prada Paradoxe 90ml</p>
+                </div>
+                <h5 class="urun-minus">79,99 €</h5>
+                <h4 class="urun-price">43,99 €</h4>
+            </div>
+            <span class="urun-span">%45</span>
+            <button class="btn-urun">Shto në shport</button>
+        </a>
+        <a class="urunler-a" href="#">
+            <div class="urun-container">
+                <div class="urun-img">
+                    <img class="urun-imag" src="img parfume/o.webp" alt="">
+                    <p class="dyqani">Dyqani:Parfumm.era</p>
+                </div>
+                <div class="urun-title">
+                    <p class="urun-title1">Versace Eros 100ml</p>
+                </div>
+                <h5 class="urun-minus">79,99 €</h5>
+                <h4 class="urun-price">43,99 €</h4>
+            </div>
+            <span class="urun-span">%45</span>
+            <button class="btn-urun">Shto në shport</button>
+        </a>
+        <a class="urunler-a" href="#">
+            <div class="urun-container">
+                <div class="urun-img">
+                    <img class="urun-imag" src="img parfume/Tom-Ford-Tobacco-Vanille-100-ml-Edp-Erkek-Parfumu.jpg" alt="">
+                    <p class="dyqani">Dyqani:Parfumm.era</p>
+                </div>
+                <div class="urun-title">
+                    <p class="urun-title1">Versace Eros 100ml</p>
+                </div>
+                <h5 class="urun-minus">79,99 €</h5>
+                <h4 class="urun-price">43,99 €</h4>
+            </div>
+            <span class="urun-span">%45</span>
+            <button class="btn-urun">Shto në shport</button>
+        </a>
+        <a class="urunler-a" href="#">
+            <div class="urun-container">
+                <div class="urun-img">
+                    <img class="urun-imag" src="img parfume/myway.webp" alt="">
+                    <p class="dyqani">Dyqani:Parfumm.era</p>
+                </div>
+                <div class="urun-title">
+                    <p class="urun-title1">Versace Eros 100ml</p>
+                </div>
+                <h5 class="urun-minus">79,99 €</h5>
+                <h4 class="urun-price">43,99 €</h4>
+            </div>
+            <span class="urun-span">%45</span>
+            <button class="btn-urun">Shto në shport</button>
+        </a>
+        <a class="urunler-a" href="#">
+            <div class="urun-container">
+                <div class="urun-img">
+                    <img class="urun-imag" src="img parfume/maybelline newyork lifter glos.webp" alt="">
+                    <p class="dyqani">Dyqani:Parfumm.era</p>
+                </div>
+                <div class="urun-title">
+                    <p class="urun-title1">Versace Eros 100ml</p>
+                </div>
+                <h5 class="urun-minus">79,99 €</h5>
+                <h4 class="urun-price">43,99 €</h4>
+            </div>
+            <span class="urun-span">%45</span>
+            <button class="btn-urun">Shto në shport</button>
+        </a>
+        <a class="urunler-a" href="#">
+            <div class="urun-container">
+                <div class="urun-img">
+                    <img class="urun-imag" src="img parfume/libre ysl.jpg" alt="">
+                    <p class="dyqani">Dyqani:Parfumm.era</p>
+                </div>
+                <div class="urun-title">
+                    <p class="urun-title1">Prada Paradoxe 90ml</p>
+                </div>
+                <h5 class="urun-minus">79,99 €</h5>
+                <h4 class="urun-price">43,99 €</h4>
+            </div>
+            <span class="urun-span">%45</span>
+            <button class="btn-urun">Shto në shport</button>
+        </a>
+        <a class="urunler-a" href="#">
+            <div class="urun-container">
+                <div class="urun-img">
+                    <img class="urun-imag" src="img parfume/kiko milano.png" alt="">
+                    <p class="dyqani">Dyqani:Parfumm.era</p>
+                </div>
+                <div class="urun-title">
+                    <p class="urun-title1">Versace Eros 100ml</p>
+                </div>
+                <h5 class="urun-minus">79,99 €</h5>
+                <h4 class="urun-price">43,99 €</h4>
+            </div>
+            <span class="urun-span">%45</span>
+            <button class="btn-urun">Shto në shport</button>
+        </a>
+        <a class="urunler-a" href="#">
+            <div class="urun-container">
+                <div class="urun-img">
+                    <img class="urun-imag" src="img parfume/gucci bloom edp 100ml.jpg" alt="">
+                    <p class="dyqani">Dyqani:Parfumm.era</p>
+                </div>
+                <div class="urun-title">
+                    <p class="urun-title1">Versace Eros 100ml</p>
+                </div>
+                <h5 class="urun-minus">79,99 €</h5>
+                <h4 class="urun-price">43,99 €</h4>
+            </div>
+            <span class="urun-span">%45</span>
+            <button class="btn-urun">Shto në shport</button>
+        </a>
+        <a class="urunler-a" href="#">
+            <div class="urun-container">
+                <div class="urun-img">
+                    <img class="urun-imag" src="img parfume/godgirl.jpg" alt="">
+                    <p class="dyqani">Dyqani:Parfumm.era</p>
+                </div>
+                <div class="urun-title">
+                    <p class="urun-title1">Versace Eros 100ml</p>
+                </div>
+                <h5 class="urun-minus">79,99 €</h5>
+                <h4 class="urun-price">43,99 €</h4>
+            </div>
+            <span class="urun-span">%45</span>
+            <button class="btn-urun">Shto në shport</button>
+        </a>
+        <a class="urunler-a" href="#">
+            <div class="urun-container">
+                <div class="urun-img">
+                    <img class="urun-imag" src="img parfume/CHRISTIAN-DIOR-SAUVAGE-MEN-EDP-100ML.png" alt="">
+                    <p class="dyqani">Dyqani:Parfumm.era</p>
+                </div>
+                <div class="urun-title">
+                    <p class="urun-title1">Versace Eros 100ml</p>
+                </div>
+                <h5 class="urun-minus">79,99 €</h5>
+                <h4 class="urun-price">43,99 €</h4>
+            </div>
+            <span class="urun-span">%45</span>
+            <button class="btn-urun">Shto në shport</button>
+        </a>
+    </section>
+    </main>
+
+
+
+        <!--  FOOTER EN ASHASI  -->
+    <footer>
+        <div class="logo-footer">
+            <a href="index.html"><img class="img-footer" src="img logo kras/kras-mall-logo2.png" alt=""></a>
+        </div>
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>Rreth Nesh</h3>
+                <ul>
+                    <li><a href="#">Historia Jonë</a></li>
+                    <li><a href="#">Puna tek Ne</a></li>
+                    <li><a href="#">Laime</a></li>
+                    <li><a href="#">Partnerët</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Ndihmë & Kontakt</h3>
+                <ul>
+                    <li><a href="#">Pyetjet e Bëra Shpesh</a></li>
+                    <li><a href="#">Kushtet e Përdorimit</a></li>
+                    <li><a href="#">Politika e Privatësisë</a></li>
+                    <li><a href="#">Na Kontaktoni</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Mënyrat e Pagesës</h3>
+                <ul>
+                    <li><a href="Kyçu.html">Kartë Krediti</a></li>
+                    <li><a href="#">PayPal</a></li>
+                    <li><a href="#">Bank Transfer</a></li>
+                    <li><a href="#">Para në Dorëzim</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Na Ndiqni në faqet tona</h3>
+                <div class="social-icons">
+                    <a target="_blank" class="social-icons-f" href="https://www.facebook.com/profile.php?id=61578635021726&locale=tr_TR"><i class="fab fa-facebook-f"></i></a>
+                    <a target="_blank" href="https://www.instagram.com/kras70mall/"><i class="fab fa-instagram"></i></a>
+                    <a target="_blank" href="https://www.tiktok.com/@kras70mall.ks"><i class="fa-brands fa-tiktok"></i></a>
+                    <a target="_blank" href="https://www.youtube.com/@kras70mall"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>© 2025 Kras70Mall. Të gjitha të drejtat e rezervuara.</p>
+        </div>
+    </footer>
+    <!--  FOOTER EN ASHASI END  -->
+
+   <script src="script.js"></script>
+</body>
+</html>
